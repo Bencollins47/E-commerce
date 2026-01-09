@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OG-KEN INDUSTRIAL COMPANY LIMITED</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="header-container">
+      <h1 class="logo">OG-KEN</h1>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2 class="hero-title">Quality and Luxury Goods Available in Stock</h2>
+      <p class="hero-subtitle">Reliable and affordable products ready for purchase.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary">View Products</button>
+        <button class="btn-secondary">Contact Us</button>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-indicator"></div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section-products" id="products">
+    <div class="container">
+      <h3 class="section-title">Featured Items</h3>
+      <p class="section-subtitle">Discover our curated collection of luxury fashion</p>
+      
+      <div class="products">
+        <div class="product" data-product="1">
+          <div class="product-media">
+            <!-- Replaced image with video and added play button -->
+            <video class="product-video" loop muted playsinline>
+              <source src="/placeholder-video.mp4" type="video/mp4">
+            </video>
+            <button class="play-btn" aria-label="Play video">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="24" fill="rgba(255,255,255,0.9)"/>
+                <path d="M20 16L32 24L20 32V16Z" fill="#1a3d2e"/>
+              </svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <h4>TOPS</h4>
+            <p>Luxury Polo Tops</p>
+            <span class="in-stock">✔ In Stock</span>
+          </div>
+        </div>
+
+        <div class="product" data-product="2">
+          <div class="product-media">
+            <video class="product-video" loop muted playsinline>
+              <source src="/placeholder-video.mp4" type="video/mp4">
+            </video>
+            <button class="play-btn" aria-label="Play video">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="24" fill="rgba(255,255,255,0.9)"/>
+                <path d="M20 16L32 24L20 32V16Z" fill="#1a3d2e"/>
+              </svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <h4>Up and Down</h4>
+            <p>Luxury Polo Up and Down Flare Trouser Mouth</p>
+            <span class="in-stock">✔ In Stock</span>
+          </div>
+        </div>
+
+        <div class="product" data-product="3">
+          <div class="product-media">
+            <video class="product-video" loop muted playsinline>
+              <source src="/placeholder-video.mp4" type="video/mp4">
+            </video>
+            <button class="play-btn" aria-label="Play video">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="24" fill="rgba(255,255,255,0.9)"/>
+                <path d="M20 16L32 24L20 32V16Z" fill="#1a3d2e"/>
+              </svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <h4>Up and Down</h4>
+            <p>Luxury Sweater Material Up and Down Flare Trouser Mouth</p>
+            <span class="in-stock">✔ In Stock</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section-categories">
+    <div class="container">
+      <h3 class="section-title">Product Categories</h3>
+      <p class="section-subtitle">Explore our diverse range of fashion items</p>
+      
+      <div class="categories">
+        <!-- Converted categories to anchor links -->
+        <a href="tops.html" class="category">
+          <span>Tops</span>
+          <div class="category-icon">→</div>
+        </a>
+        <a href="trousers.html" class="category">
+          <span>Up and Down Trouser</span>
+          <div class="category-icon">→</div>
+        </a>
+        <a href="knickers.html" class="category">
+          <span>Up and Down Knicker</span>
+          <div class="category-icon">→</div>
+        </a>
+        <a href="jeans.html" class="category">
+          <span>Jeans Trouser and Knicker</span>
+          <div class="category-icon">→</div>
+        </a>
+        <a href="skirts.html" class="category">
+          <span>Jeans Skirt</span>
+          <div class="category-icon">→</div>
+        </a>
+        <a href="watches.html" class="category">
+          <span>Watch</span>
+          <div class="category-icon">→</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section-why-us">
+    <div class="container">
+      <h3 class="section-title">Why Choose Us?</h3>
+      <p class="section-subtitle">Excellence in every aspect of our service</p>
+      
+      <div class="why-us">
+        <div class="why-item">
+          <div class="why-icon">✓</div>
+          <h4>Quality products</h4>
+          <p>Carefully selected premium items</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">✓</div>
+          <h4>Always updated stock</h4>
+          <p>Fresh inventory regularly updated</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">✓</div>
+          <h4>Affordable prices</h4>
+          <p>Luxury doesn't have to be expensive</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">✓</div>
+          <h4>Fast response</h4>
+          <p>Quick and reliable customer service</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <div class="contact-content">
+      <h3>Ready to Order?</h3>
+      <p>Contact us today to confirm availability and place your order.</p>
+      <button class="btn-contact">Get In Touch</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h2>OG-KEN</h2>
+        <p>Industrial Company Limited</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Shop</h4>
+          <a href="#products">Products</a>
+          <a href="#products">Categories</a>
+          <a href="#products">New Arrivals</a>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 OG-KEN Industrial Company Limited. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
